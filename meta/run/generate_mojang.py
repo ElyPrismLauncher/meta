@@ -54,12 +54,12 @@ ensure_component_dir(LWJGL3_COMPONENT)
 def map_log4j_artifact(name):
     version = name.version
     if version == "2.0-beta9":
-        return "2.0-beta9-fixed", "https://elyprismlauncher.github.io/files/maven/%s"
+        return "2.0-beta9-fixed", "https://files.pineconemc.ru/maven/%s"
 
     x = pversion.parse(version)
     if x <= pversion.parse("2.0"):
         if name.artifact == "log4j-core":
-            return "2.0-rc2-fixed", "https://elyprismlauncher.github.io/files/maven/%s"
+            return "2.0-rc2-fixed", "https://files.pineconemc.ru/maven/%s"
         else:
             # NOTE: only log4j-core needs to be patched according to https://access.redhat.com/security/vulnerabilities/RHSB-2021-009
             return None, None
